@@ -152,7 +152,7 @@ const copy = {
       "Permits, status and related applications. Intellectual property, including the managing partner’s postgraduate specialism. Human rights instructions, and legislative drafting for those who need a statute or instrument properly made.",
     story_1_title: "Government and related mandates",
     story_1_body:
-      "Instructions from government and public bodies, including public procurement. Work that requires both courtesy and a complete file.",
+      "Instructions from government and public bodies are within our capacity. Work that requires both courtesy and a complete file.",
     story_2_title: "Labour disputes and collective claims",
     story_2_body:
       "Including a class of claims against a large employer. Individual grievances are received with the same attention.",
@@ -521,7 +521,7 @@ const heroCopyByLang = {
     },
     {
       title: "Trusted with government work?",
-      copy: "Government has instructed this firm on legal matters of weight, including public procurement. That trust was earned by careful preparation and a complete file, and that is the standard we keep.",
+      copy: "Government has instructed this firm on electoral petitions. That trust was earned by careful preparation and a complete file, and that is the standard we keep.",
     },
     {
       title: "A dispute that belongs in court?",
