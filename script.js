@@ -146,13 +146,13 @@ const copy = {
       "Civil litigation in the superior courts, criminal defence, and debt recovery. Where a quieter route is available, we advise on alternative dispute resolution. The object is a result, not a spectacle.",
     practice_5_title: "Banking, finance and public-sector work",
     practice_5_body:
-      "Lending, security and the recovery of private loans. Public procurement, constitutional and administrative law, and government-related mandates, drawing on more than two decades of procurement experience within the team. We are comfortable opposite the State, and instructed by it.",
+      "Lending, security and the recovery of private loans. Public procurement, constitutional and administrative law, and government-related mandates, drawing on more than two decades of procurement experience within the team. The firm has been instructed by government on such work, and brings that care to every public-sector brief.",
     practice_6_title: "Immigration, intellectual property and rights",
     practice_6_body:
       "Permits, status and related applications. Intellectual property, including the managing partner’s postgraduate specialism. Human rights instructions, and legislative drafting for those who need a statute or instrument properly made.",
     story_1_title: "Government and related mandates",
     story_1_body:
-      "Instructions touching the State, public bodies and public procurement. Work that requires both courtesy and a complete file.",
+      "Instructions from government and public bodies, including public procurement. Work that requires both courtesy and a complete file.",
     story_2_title: "Labour disputes and collective claims",
     story_2_body:
       "Including a class of claims against a large employer. Individual grievances are received with the same attention.",
@@ -258,13 +258,13 @@ const copy = {
       "Civil litigation m’makhoti apamwamba, chitetezo cha milandu yaupandu, ndi kubweza ngongole. Pomwe njira yachetechete ilipo, timapereka upangiri wa alternative dispute resolution. Cholinga ndi chotsatira, osati chiwonetsero.",
     practice_5_title: "Mabanki, ndalama ndi ntchito za boma",
     practice_5_body:
-      "Ngongole, chitetezo ndi kubweza ndalama za munthu payekha. Public procurement, constitutional ndi administrative law, ndi ntchito zogwirizana ndi boma, potengera zaka zoposa makumi awiri za procurement mu gulu lathu. Timakhala bwino motsutsana ndi boma, komanso tikalandira ntchito kuchokera kwa boma.",
+      "Ngongole, chitetezo ndi kubweza ndalama za munthu payekha. Public procurement, constitutional ndi administrative law, ndi ntchito zogwirizana ndi boma, potengera zaka zoposa makumi awiri za procurement mu gulu lathu. Kampani yatelandira ntchito yoteroyo kuchokera kwa boma, ndipo chidwi chomwecho chimaperekedwa pa nkhani zonse za boma.",
     practice_6_title: "Immigration, intellectual property ndi ufulu",
     practice_6_body:
       "Ziphaso, udindo ndi mapempho ogwirizana. Intellectual property, kuphatikizapo maphunziro a managing partner. Nkhani za human rights, ndi legislative drafting kwa iwo ofuna malamulo kapena zolemba zopangidwa bwino.",
     story_1_title: "Ntchito za boma ndi zofananira",
     story_1_body:
-      "Nkhani zokhudza boma, mabungwe a boma ndi public procurement. Ntchito yofuna ulemu ndi fayilo yathunthu.",
+      "Ntchito yochokera kwa boma ndi mabungwe a boma, kuphatikizapo public procurement. Ntchito yofuna ulemu ndi fayilo yathunthu.",
     story_2_title: "Mikangano ya ntchito ndi collective claims",
     story_2_body:
       "Kuphatikizapo gulu la milandu motsutsana ndi abwana aakulu. Nkhani ya munthu payekha imalandiridwanso ndi chidwi chomwecho.",
@@ -370,13 +370,13 @@ const copy = {
       "Civil litigation mu makoti ayakalamba, ukulama mu milandu yaububifi, no kukonka amalampo. Apo inshila iishipilibuka ili, tupela ubufundo bwa alternative dispute resolution. Icilolwa e ficincincye, te ciishibishibisha.",
     practice_5_title: "Amabanki, indalama ne milimo ya govamente",
     practice_5_body:
-      "Amalampo, ukulama no kukonka indalama sha muntu mwine. Public procurement, constitutional na administrative law, ne milimo iya govamente, ukufuma ku myaka iingi iya procurement mu tremu yesu. Twishiba ukubomba na govamente, kabili twapokelela no milimo kuli yo.",
+      "Amalampo, ukulama no kukonka indalama sha muntu mwine. Public procurement, constitutional na administrative law, ne milimo iya govamente, ukufuma ku myaka iingi iya procurement mu tremu yesu. Ikampani yapokelelwa imilimo iyo kuli govamente, kabili cinecine cimo cilepelwa pa milimo yonse iya boma.",
     practice_6_title: "Immigration, intellectual property ne nsambu",
     practice_6_body:
       "Amapemiti, umushobo ne filombwa ifyalunduluka. Intellectual property, ukupatulapo amasambililo ya managing partner. Imilandu ya human rights, ne legislative drafting kuli abo abafwaya ifunde nangu icipapulo icisuma.",
     story_1_title: "Imilimo ya govamente ne ifyalunduluka",
     story_1_body:
-      "Imilandu iya govamente, amabungwe ya boma ne public procurement. Imilimo iifwaya ubucinshi ne fyailo fyasuma.",
+      "Imilimo iya govamente na amabungwe ya boma, ukupatulapo public procurement. Imilimo iifwaya ubucinshi ne fyailo fyasuma.",
     story_2_title: "Amakaka ya milimo ne collective claims",
     story_2_body:
       "Ukupatulapo icilunduluko ca milandu ukulwa ne bakalamba. Umulandu wa muntu umo naumo wapokelelwa ne cinecine cimo.",
@@ -520,8 +520,8 @@ const heroCopyByLang = {
       copy: "Formation, governance, contracts, mergers and competition sit in one commercial picture, staffed for the brief you actually have.",
     },
     {
-      title: "Instructed by, or opposite, the State?",
-      copy: "Public-sector mandates and procurement files are familiar ground. Courtesy to the office, and a complete record of the file.",
+      title: "Trusted with government work?",
+      copy: "Government has instructed this firm on legal matters of weight, including public procurement. That trust was earned by careful preparation and a complete file, and that is the standard we keep.",
     },
     {
       title: "A dispute that belongs in court?",
@@ -562,8 +562,8 @@ const heroCopyByLang = {
       copy: "Kukhazikitsa, kayendedwe, makontrakiti, mergers ndi competition zili mu chithunzi chimodzi cha bizinesi, chokwanira nkhaniyanu.",
     },
     {
-      title: "Ntchito ya boma, kapena motsutsana ndi boma?",
-      copy: "Ntchito za boma ndi procurement ndi zodziwika. Ulemu ku ofesi, ndi mbiri yathunthu ya fayilo.",
+      title: "Boma latidalira ndi ntchito yake?",
+      copy: "Boma latipatsa ntchito za zamalamulo zofunika, kuphatikizapo public procurement. Chikhulupirirocho chinapezedwa ndi kukonzekera bwino ndi fayilo yathunthu, ndipo ndi chomwecho timasunga.",
     },
     {
       title: "Mkangano woyenera khoti?",
@@ -604,8 +604,8 @@ const heroCopyByLang = {
       copy: "Ukwikisha, ukutungulula, amakontrakiti, mergers ne competition yaba mu cishinka cimo ca bizinesi, icakulingana ne mulandu wenu.",
     },
     {
-      title: "Imilimo ya govamente, nangu ukulwa na yo?",
-      copy: "Imilimo ya govamente ne procurement eyishibikwa. Ubucinshi ku ofesi, ne fyebo fyasuma fya fyailo.",
+      title: "Govamente yalitusha ne milimo yayo?",
+      copy: "Govamente yalitupela imilimo iya milandu iyakalamba, ukupatulapo public procurement. Ukwishinka uko kwafumine ku kwampana no fyailo fyasuma, kabili e musango uo tulekona.",
     },
     {
       title: "Akaka kafwile ku koti?",
